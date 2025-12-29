@@ -1,0 +1,30 @@
+app:
+  name: "SalesAutomator"
+  version: "1.0.0"
+
+paths:
+  input_dir: "data/input"
+  output_dir: "data/output"
+  archive_dir: "data/archive"
+  log_dir: "logs"
+
+processing:
+  file_pattern: "sales_*.xlsx"
+  required_columns:
+    - "Order ID"
+    - "Product"
+    - "Category"
+    - "Amount"
+    - "Date"
+    - "Region"
+
+report:
+  filename_prefix: "Consolidated_Sales_Report"
+  sheets:
+    - name: "Executive Summary"
+      type: "summary"
+    - name: "Detailed Data"
+      type: "raw"
+  styling:
+    header_color: "4F81BD"
+    font_name: "Calibri"

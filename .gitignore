@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Data (Ignore all except placeholder/readme if exists, but we want to ignore generated files)
+data/input/*.xlsx
+data/input/*.csv
+data/output/*.xlsx
+data/output/*.pdf
+!data/input/.gitkeep
+
+# Logs
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
